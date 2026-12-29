@@ -1,0 +1,42 @@
+{
+  "onnx": "model.onnx",
+  "input_size": 224,
+  "input_spec": "float32 NCHW RGB 0..255 (normalisation is inside the graph)",
+  "outputs": [
+    "posture_logits",
+    "airway_logits"
+  ],
+  "posture_classes": [
+    "supine",
+    "prone",
+    "side"
+  ],
+  "airway_classes": [
+    "clear",
+    "partial",
+    "blocked"
+  ],
+  "temperature": {
+    "posture": 1.313145243657549,
+    "airway": 0.757578299350485
+  },
+  "thresholds": {
+    "prone": 0.11670384779105805,
+    "airway": 0.18995048627729805
+  },
+  "alert_config": {
+    "tau_s": 3.0,
+    "prone_on": 0.4,
+    "prone_off": 0.2,
+    "airway_on": 0.18995048627729805,
+    "airway_off": 0.11397029176637882,
+    "hold_on_s": 4.0,
+    "hold_off_s": 6.0,
+    "conf_min": 0.55,
+    "stale_s": 15.0
+  },
+  "crop_policy": "crop a square around the baby: side = max(box_w, box_h) * 1.3 (body) ; letterbox with grey 114; resize with cv2 INTER_AREA/LINEAR (sleepsafe.imgops.crop_resize)",
+  "source_run": "20261229-113716_A_continued_air400_369378",
+  "variant": "model_fp32.onnx",
+  "notes": "prone_on/prone_off/hold_on_s tuned on a VALIDATION replay clip and checked once on a TEST replay clip (notebook 06). airway_on/airway_off are still the untuned starting values; airway alerts are NOT validated."
+}
