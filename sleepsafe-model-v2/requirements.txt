@@ -1,0 +1,7 @@
+numpy
+scipy
+pandas
+onnxruntime
+opencv-python-headless
+flask
+requests
