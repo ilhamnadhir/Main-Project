@@ -21,14 +21,13 @@ The system uses acoustic feature extraction and a Support Vector Machine (SVM) c
 ## 📁 Project Structure
 
 ```text
-Baby_Monitoring_GitHub/
+MODEL2/
 │
 ├── app.py
 ├── requirements.txt
 ├── README.md
-│
-└── models/
-    └── baby_cry_detector.pkl
+├──baby_cry_detector.pkl
+    
 ```
 
 ## ⚙️ Installation & Setup
