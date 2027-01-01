@@ -1,4 +1,4 @@
-# Robust Baby Cry Detection System
+#  Baby Cry Detection System
 
 A machine learning-based baby cry detection system designed to distinguish infant crying from typical environmental and background sounds, including human speech, patient monitor beeps, and fan noise.
 
