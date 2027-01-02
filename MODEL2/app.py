@@ -1,4 +1,3 @@
-```python
 import os
 import tempfile
 import joblib
@@ -272,4 +271,3 @@ async def predict(file: UploadFile = File(...)):
             os.remove(temp_path)
 
         await file.close()
-```
