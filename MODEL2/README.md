@@ -35,8 +35,8 @@ MODEL2/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd Baby_Monitoring_GitHub
+git clone https://github.com/ilhamnadhir/Main-Project.git
+cd Main-Project/MODEL2
 ```
 
 ### 2. Install Dependencies
